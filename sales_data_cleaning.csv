@@ -1,0 +1,101 @@
+Order_ID, Customer Name ,Age,Gender,City,Product,Category,Quantity,Unit Price,Order Date,Payment Method,Discount,Total Amount,Customer Email,Sales Rep
+ORD001,Nihal,36.0,Other,Kochi,Monitor,Electronics,1.0,45999.0,2026-01-29,Debit Card,0.1,41399.1,customer1@example.com,TEMP-TEST-USER
+ORD002,Diya,40.0,Female,Kottayam,Keyboard,Accessories,4.0,45999.0,2026-04-22,UPI,0.1,165596.4,customer2@example.com,Joel
+ORD003,Alan,41.0,Male, kochi ,Headphones,Electronics,4.0,15999.0,2026-06-16,Cash,0.05,60796.2,customer3@example.com,Riya
+ORD004,Arjun,25.0,Other,Thrissur,Keyboard,Electronics,5.0,45999.0,2026-10-19,Credit Card,0.05,218495.25,customer4@example.com,Joel
+ORD005,Anu,,Male,Kozhikode,Laptop,Accessories,4.0,45999.0,2026-02-16,Debit Card,0.15,156396.6,customer5@example.com,Fathima
+ORD006,Sneha,35.0,Female,Kottayam,Keyboard,Electronics,5.0,45999.0,15/02/2026,Cash,0.05,218495.25,customer6@example.com,Riya
+ORD007,Nihal,32.0,Female,Kochi ,Monitor,Computers,3.0,799.0,2026-05-12,UPI,0.1,2157.3,customer7@example.com,Joel
+ORD008,Meera,250,Other,Kozhikode,Monitor,Computers,4.0,45999.0,2026-04-27,Cash,0.0,183996.0,customer8@example.com,Manu
+ORD009,Anu,53.0,Female,KOCHI,Laptop,Computers,2.0,45999.0,2026-08-25,Cash,0.1,82798.2,customer9@example.com,Fathima
+ORD010,Diya,41.0,Male,Kozhikode,Mouse,Electronics,3.0,45999.0,2026-02-11,UPI,0.05,131097.15,customer10@example.com,Riya
+ORD011,Nihal,54.0,Male,Kochi,Monitor,Accessories,3.0,45999.0,2026-07-10,Debit Card,0.1,124197.3,customer11@example.com,Fathima
+ORD012,Meera,twenty five,Female,Thiruvananthapuram,Keyboard,Computers,1.0,15999.0,2026-03-06,Credit Card,0.15,13599.15,customer12@example.com,Manu
+ORD013,Rahul,53.0,Female,,Headphones,Computers,5.0,699.0,2026-03-30,Credit Card,0.0,3495.0,customer13@example.com,Fathima
+ORD014,Diya,60.0,Male,Kozhikode,Keyboard,Accessories,1.0,15999.0,2026-09-02,Credit Card,0.1,14399.1,customer14@example.com,Riya
+ORD015,Akhil,51.0,female,Thrissur,Keyboard,Computers,2.0,799.0,2026-02-18,Cash,0.0,1598.0,customer15@example.com,Fathima
+ORD016,Arjun,39.0,Male,Kochi,Keyboard,Electronics,5.0,799.0,2026-04-01,Debit Card,0.05,3795.25,customer16@example.com,Fathima
+ORD017,Akhil,32.0,Female,Thiruvananthpuram,Smartphone,Accessories,4.0,2499.0,2026-09-30,Credit Card,0.15,8496.6,customer17@example.com,Fathima
+ORD018,Sneha,29.0,Other,Thiruvananthapuram,Monitor,Computers,3,1299.0,2026-05-15,Debit Card,0.15,3312.45,customer18@example.com,Manu
+ORD019,Sneha,23.0,Male,Thrissur,Headphones,Computers,1.0,799.0,"Mar 08, 2026",Cash,0.05,759.05,customer19@example.com,Fathima
+ORD020,Alan,18.0, MALE ,Kozhikode,Monitor,Accessories,3.0,1299.0,2026-05-10,Credit Card,0.05,3702.15,customer20@example.com,Fathima
+ORD021,Arjun,45.0,Female,Thrissur,Keyboard,Computers,1.0,,2026-01-13,UPI,0.0,15999.0,customer21@example.com,Manu
+ORD022,Anu,47.0,Female,Kochi,Mouse,Computers,1.0,1299.0,2026-02-21,Credit Card,0.1,1169.1,customer22@example.com,Joel
+ORD023,Meera,44.0,Male,Thiruvananthapuram,Laptop,Electronics,5.0,15999.0,2026-10-15,Credit Card,0.05,75995.25,customer23@example.com,Manu
+ORD024,Akhil,29.0,Male,Thrissur,Keyboard,Accessories,3.0,45999.0,2026-10-09,upi,0.0,137997.0,customer24@example.com,Fathima
+ORD025,Rahul,59.0,Female,Kozhikode,Mouse,Computers,3.0,2499.0,2026-05-12,Credit Card,0.15,6372.45,customer25@example.com,Riya
+ORD026,Alan,41.0,Female,Thiruvananthapuram,Mouse,Electronics,2.0,45999.0,2026-02-02,Debit Card,0.0,91998.0,customer26@example.com,Fathima
+ORD027,Arjun,49.0,Other,Kottayam,Monitor,Electronics,1.0,1299.0,2026-02-02,Debit Card,0.0,1299.0,customer27@example.com,Joel
+ORD028,Akhil,24.0,Male,Kozhikode,Keyboard,Electronics,5.0,1299.0,2026-09-06,Credit Card,0.0,6495.0,customer28@example.com,Joel
+ORD029,Sneha,45.0,Female,Thrissur,Mouse,Computers,5.0,1299.0,2026-03-18,,0.0,6495.0,customer29@example.com,Joel
+ORD030,Akhil,30.0,Male,Kottayam,Smartphone,Electronics,999,799.0,2026-09-25,UPI,0.1,719.1,customer30@example.com,Fathima
+ORD031,Alan,22.0,Male,Kozhikode,Headphones,Electronics,5.0,699.0,2026-08-20,Credit Card,0.0,3495.0,customer31@example.com,Fathima
+ORD032,Akhil,49.0,Other,Thiruvananthapuram,Headphones,Electronics,3.0,2499.0,2026-10-09,Credit card ,0.15,6372.45,customer32@example.com,Riya
+ORD033,Alan,56.0,Female,Thrissur,Headphones,Accessories,1.0,799.0,2026-06-29,Debit Card,0.0,799.0,customer33@example.com,Joel
+ORD034,Meera,60.0,Other,Thiruvananthapuram,Headphnes,Accessories,1.0,1299.0,2026-05-31,Credit Card,0.05,1234.05,customer34@example.com,Riya
+ORD035,Rahul,30.0,Female,Kochi,Monitor,Computers,5.0,799.0,2026-02-06,Credit Card,0.0,3995.0,customer35@example.com,Fathima
+ORD036,Parvathy,35.0,Female,Kottayam,Monitor,Electronics,5.0,45999.0,2026/04/12,UPI,0.15,195495.75,customer36@example.com,Fathima
+ORD037,Anu,42.0,Other,Kochi,Keyboard,Computers,5.0,799.0,2026-04-01,UPI,0.05,3795.25,customer37@example.com,Manu
+ORD038,Sneha,40.0,Female,Kottayam,Smartphone,Accessories,3.0,15999.0,2026-01-08,Debit Card,0.05,45597.15,,Fathima
+ORD039,Anu,49.0,Female,Thrissur,Keyboard,Electronics,1.0,15999.0,2026-10-17,UPI,0.15,13599.15,customer39@example.com,Fathima
+ORD040,Alan,36.0,Male,Thrissur,Monitor,Computers,1.0,699.0,2026-01-06,Debit Card,0.1,629.1,customer40@example.com,Riya
+ORD041,Diya,37.0,Female,Thiruvananthapuram, laptop ,Computers,2.0,45999.0,2026-07-01,Cash,0.05,87398.1,customer41@example.com,Joel
+ORD042,Nihal,23.0,Male,Kottayam,Keyboard,Electronics,4.0,15999.0,2026-07-15,Cash,0.05,60796.2,customer42@example.com,Joel
+ORD043,Rahul, thirty ,Female,Kottayam,Monitor,Computers,2.0,2499.0,2026-09-02,Cash,0.1,4498.2,customer43@example.com,Riya
+ORD044,Parvathy,33.0,Female,Kochi,Monitor,Electronics,5.0,799.0,2026-04-04,Cash,0.05,3795.25,customer44@example.com,Riya
+ORD045,Anu,24.0,Female,Kozhikode,Laptop,Accessories,5.0,999999,2026-02-04,Debit Card,0.1,3145.5,customer45@example.com,Riya
+ORD046,Anu,53.0,Female,Kozhikode,Mouse,Accessories,4.0,799.0,2026-07-24,Cash,0.0,3196.0,customer46@example.com,Manu
+ORD047,Parvathy,49.0,Other,Thrissur,Smartphone,Accessories,5.0,1299.0,2026-01-14,Credit Card,0.15,5520.75,customer47@example.com,Riya
+ORD048,Rahul,45.0,Male,Kottayam,Keyboard,electronics,5.0,1299.0,2026-01-15,UPI,0.0,6495.0,customer48@example.com,Manu
+ORD049,Anu,22.0,Other,Kochi,Laptop,Accessories,5.0,15999.0,2026-10-05,Debit Card,0.15,67995.75,customer49@example.com,Riya
+ORD050,Sneha,28.0,Other,Thiruvananthapuram,Monitor,Accessories,5.0,699.0,2026-08-22,Debit Card,0.15,2970.75,customer50@example.com,Fathima
+ORD051,Anu,53.0,Male,Thiruvananthapuram,Mouse,Computers,4.0,45999.0,2026-09-15,Cash,0.1,165596.4,customer51@example.com,Manu
+ORD052,Arjun,28.0,Female,Kochi,Laptop,Accessories,4.0,2499.0,2026-05-24,UPI,,8996.4,customer52@example.com,Manu
+ORD053,Meera,39.0,Male,Thrissur,Headphones,Accessories,4.0,1299.0,2026-04-24,UPI,0.05,4936.2,customer53@example.com,Fathima
+ORD054,Sneha,46.0,Other,Kottayam,Keyboard,Computers,2.0,1299.0,2026-04-09,Credit Card,0.15,2208.3,customer54@example.com,Fathima
+ORD055,Arjun,26.0,Other,Kozhikode,Mouse,Computers,5.0,15999,2026-07-09,UPI,0.05,3320.25,customer55@example.com,Manu
+ORD056,Rahul,43.0,Other,Kozhikode,Smartphone,Computers,1.0,45999.0,2026-02-09,Cash,0.0,45999.0,customer56@example.com,Fathima
+ORD057,Diya,42.0,Female,Kozhikode,Smartphone,Computers,4.0,799.0,2026-02-11,Cash,0.1,2876.4,customer57@example.com,Joel
+ORD058,Parvathy,37.0,Other,Kottayam,Monitor,Computers,1.0,45999.0,2026-10-11,UPI,0.05,43699.05,customer58@example.com,Manu
+ORD059,Akhil,40.0,Male,Kochi,Headphones,Electronics,4.0,15999.0,2026-06-19,Credt Card,0.0,63996.0,customer59@example.com,Fathima
+ORD060,Parvathy,49.0,Other,Kottayam,Monitor,Accessories,3.0,2499.0,2026-05-28,UPI,0.1,6747.3,customer60@example.com,Fathima
+ORD061,Anu,51.0,Female,Thrissur,Laptop,Accessories,1.0,699.0,2026-07-17,Debit Card,0.15,594.15,customer61@example.com,Manu
+ORD062,Arjun,49.0,Male,Thrissur,Smartphone,Computers,5.0,45999.0,2026-08-17,Debit Card,0.0,check,customer62@example.com,Manu
+ORD063,Meera,31.0,Female,Kottayam,Laptop,Electronics,4.0,2499.0,2026-10-08,Debit Card,0.1,8996.4,customer63@example.com,Manu
+ORD064,Diya,25.0,Male,Kottayam,Smartphone,Accessories,4.0,2499.0,not_a_date,Debit Card,0.0,9996.0,customer64@example.com,Manu
+ORD065,Sneha,18.0,Other,Kottayam,Smartphone,Accessories,1.0,2499.0,2026-02-05,Credit Card,0.1,2249.1,customer65@example.com,Joel
+ORD066,Anu,38.0,Male,Kochi,Monitor,Accessories,5.0,15999.0,2026-01-04,UPI,0.0,79995.0,customer66@example.com,Manu
+ORD067,Rahul,59.0,,Thiruvananthapuram,Keyboard,Electronics,4.0,45999.0,2026-04-01,Debit Card,0.05,174796.2,customer67@example.com,Joel
+ORD068,Anu,34.0,Other,Kochi,Smartphone,Computers,4.0,45999.0,2026-03-27,Cash,0.1,165596.4,customer68@example.com,Joel
+ORD069,Sneha,19.0,Male,Kochi,Mouse,Accessories,1.0,799.0,2026-01-28,Debit Card,0.1,719.1,customer69@example.com,Joel
+ORD070,Rahul,37.0,Female,Kottayam,Monitor,Computers,two,799.0,2026-03-01,UPI,0.0,3995.0,customer70@example.com,Joel
+ORD071,Akhil,18.0,Female,Kochi,Laptop,Computers,2.0,15999.0,2026-07-01,Cash,0.15,27198.3,customer71@example.com,Joel
+ORD072,Alan,28.0,Female,Thrissur,Monitor,Computers,5.0,1299.0,2026-10-06,UPI,0.05,6170.25,customer72@example.com,Joel
+ORD073,Alan,37.0,Female,Kozhikode,Headphones,Electronics,5.0,45999.0,2026-02-07,Debit Card,0.15,195495.75,customer73@example.com,Fathima
+ORD074,Arjun,21.0,Other,Kozhikode,Laptop,Computers,3.0,unknown,2026-08-09,UPI,0.1,124197.3,customer74@example.com,Riya
+ORD075,Diya,40.0,Other,Thrissur,Mouse,Accessories,1.0,1299.0,2026-01-17,UPI,0.0,1299.0,customer75@example.com,Fathima
+ORD076,Alan,37.0,Other,Kozhikode,Headphones,Accessories,1.0,799.0,2026-01-28,Cash,0.0,799.0,customer76@example.com,Riya
+ORD077,Nihal,41.0,Other,Thiruvananthapuram,Mouse,Computers,2.0,699.0,2026-06-21,Credit Card,0.1,9999999,customer77@example.com,Riya
+ORD078,Meera,35.0,Male,Kozhikode,Monitor,Electronics,2.0,699.0,2026-07-14,Credit Card,0.1,1258.2,customer78@example.com,Joel
+ORD079,Parvathy,47.0,Male,Kottayam,Keyboard,Electronics,1.0,799.0,2026-02-05,Cash,0.05,759.05,customer79@example.com,Riya
+ORD080,Meera,44.0,Male,Thrissur,Mouse,Accessories,5.0,1299.0,31-13-2026,Cash,0.0,6495.0,customer80@example.com,Manu
+ORD081,Rahul,58.0,Male,Thrissur,Headphones,Computers,1.0,2499.0,2026-01-11,Credit Card,0.15,2124.15,customer81@example.com,Manu
+ORD082,Rahul,22.0,Male,Thiruvananthapuram,Mouse,Accessories,3.0,2499.0,2026-07-30,Debit Card,0.0,7497.0,customer82@example.com,Fathima
+ORD083,Meera,28.0,Other,Thiruvananthapuram,Mouse,Electronics,,15999.0,2026-05-10,Debit Card,0.1,43197.3,customer83@example.com,Fathima
+ORD084,Parvathy,52.0,Other,Kozhikode,Smartphone,Electronics,3.0,2499.0,2026-10-04,Cash,0.15,6372.45,customer84@example.com,Fathima
+ORD085,Diya,28.0,Female,Kozhikode,Smartphone,Accessories,4.0,15999.0,2026-05-29,UPI,0.05,60796.2,customer85@example.com,Riya
+ORD086,Alan,-5,Female,Kochi,Headphones,Accessories,1.0,799.0,2026-04-11,Credit Card,0.15,679.15,customer86@example.com,Riya
+ORD087,Diya,56.0,Female,Kozhikode,Monitor,Computers,4.0,1299.0,2026-09-14,Credit Card,0.0,5196.0,customer87@example.com,Manu
+ORD088,Arjun,46.0,Female,Kozhikode,Keyboard,Accessories,4.0,799.0,2026-10-15,UPI,0.0,3196.0,customer88@example.com,Joel
+ORD089,Meera,51.0,Other,Kochi,Monitor,Computers,-3,45999.0,2026-04-27,Cash,0.05,131097.15,customer89@example.com,Fathima
+ORD090,Rahul,50.0,Male,Kozhikode,Laptop,Computers,2.0,799.0,2026-02-19,Credit Card,0.1,1438.2,customer90@example.com,Joel
+ORD011,Nihal,54.0,Male,Kochi,Monitor,Accessories,3.0,45999.0,2026-07-10,Debit Card,0.1,124197.3,customer11@example.com,Fathima
+ORD092,Akhil,53.0,Other,Kochi,Keyboard,Accessories,5.0,2499.0,2026-05-21,Cash,0.05,11870.25,customer92@example.com,Riya
+ORD093,Sneha,58.0,Female,Thrissur,Headphones,Electronics,2.0,1299.0,2026-03-29,UPI,1.75,2598.0,customer93@example.com,Manu
+ORD094,Nihal,18.0,Female,Thiruvananthapuram,Headphones,Computers,5.0,15999.0,2026-09-11,Cash,0.1,71995.5,customer94@example.com,Fathima
+ORD095,Arjun,52.0,Other,Thrissur,Laptop,Computers,3.0,15999.0,2026-04-20,Debit Card,0.05,45597.15,customer95@example.com,Fathima
+ORD026,Alan,41.0,Female,Thiruvananthapuram,Mouse,Electronics,2.0,45999.0,2026-02-02,Debit Card,0.0,91998.0,customer26@example.com,Fathima
+ORD097,Parvathy,23.0,Other,Thiruvananthapuram,Keyboard,Accessories,3.0,699.0,2026-05-30,Cash,0.05,1992.15,customer97@example.com,Fathima
+ORD098,Meera,60.0,Other,Thrissur,Mouse,Accessories,3.0,-500,2026-02-23,UPI,0.0,2397.0,customer98@example.com,Manu
+ORD099,Akhil,44.0,Other,Thrissur,Keyboard,Accessories,2.0,1299.0,2026-04-03,UPI,0.05,2468.1,customer99@example.com,Fathima
+ORD100,Rahul,25.0,Other,Kozhikode,Mouse,Computers,3.0,799.0,2026-10-22,Cash,0.05,2277.15,customer100@example.com,Fathima
